@@ -215,94 +215,42 @@
     <!-- ============ PRODUCT PREVIEW ============ -->
     <section class="section" id="preview">
       <div class="container">
-        <p class="section-eyebrow">A look at the direction</p>
-        <h2 class="section-title">The workspace we&rsquo;re building</h2>
-        <p class="section-lead">An early look at the interface &mdash; clips on the left, preview in the middle, timeline below. Screens and details will change before beta.</p>
+        <p class="section-eyebrow">Real product, real captions</p>
+        <h2 class="section-title">The actual editor</h2>
+        <p class="section-lead">These are screenshots of the software running &mdash; not a design mock-up. The captions were transcribed from a voice-over by our own speech-to-text, on our server.</p>
 
         <div class="preview-wrap reveal">
-
-          <!-- CSS mock of the Arrowlogy editor -->
-          <div class="app-frame">
-            <div class="app-titlebar">
-              <span class="dots"><i></i><i></i><i></i></span>
-              <span class="app-title">Arrowlogy &mdash; Sunset Hike.mp4</span>
-              <span class="app-export-chip">Export</span>
-            </div>
-
-            <div class="app-body">
-              <!-- Media bin -->
-              <aside class="app-media" aria-hidden="true">
-                <p class="panel-label">Media</p>
-                <div class="thumb thumb-selected">
-                  <span class="thumb-visual vis-a"></span>
-                  <span class="thumb-name">Sunset Hike</span>
-                </div>
-                <div class="thumb">
-                  <span class="thumb-visual vis-b"></span>
-                  <span class="thumb-name">City B-roll</span>
-                </div>
-                <div class="thumb">
-                  <span class="thumb-visual vis-c"></span>
-                  <span class="thumb-name">Intro title</span>
-                </div>
-              </aside>
-
-              <!-- Stage: preview + timeline -->
-              <div class="app-stage">
-                <div class="preview" aria-hidden="true">
-                  <div class="preview-scene">
-                    <div class="sun"></div>
-                    <div class="mountain m1"></div>
-                    <div class="mountain m2"></div>
-                    <button class="play-btn" tabindex="-1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8V4z"/></svg></button>
-                    <div class="caption-strip">&hellip;and that's when we saw the first of the sunset. <b>Captions processed in the cloud</b></div>
-                    <div class="scrubber"><span class="scrub-track"></span><span class="scrub-fill"></span><span class="scrub-knob"></span></div>
-                  </div>
-                </div>
-
-                <div class="timeline" aria-hidden="true">
-                  <div class="tl-ruler">
-                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-                  </div>
-                  <div class="tl-track">
-                    <span class="tl-track-label">Video</span>
-                    <div class="tl-clips">
-                      <span class="clip clip-main">Sunset Hike</span>
-                      <span class="clip clip-b">City B-roll</span>
-                    </div>
-                  </div>
-                  <div class="tl-track">
-                    <span class="tl-track-label">Audio</span>
-                    <div class="tl-wave">
-                      <i style="height:30%"></i><i style="height:60%"></i><i style="height:85%"></i><i style="height:55%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:60%"></i><i style="height:90%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:80%"></i><i style="height:50%"></i>
-                    </div>
-                  </div>
-                  <div class="tl-track">
-                    <span class="tl-track-label">Captions</span>
-                    <div class="tl-caps">
-                      <span class="cap"></span><span class="cap"></span><span class="cap"></span><span class="cap"></span><span class="cap"></span>
-                    </div>
-                  </div>
-                  <div class="tl-playhead"></div>
-                </div>
-              </div>
-
-              <!-- Assistant -->
-              <aside class="app-assistant" aria-hidden="true">
-                <p class="panel-label">Jobs</p>
-                <div class="chat">
-                  <p class="bubble user">Caption this and trim the dead air.</p>
-                  <p class="bubble ai">Processing in the cloud&hellip; 1m 40s. Source files delete in 24h.</p>
-                </div>
-                <div class="chat-input">Describe the edit&hellip; <span class="send-btn">&#10148;</span></div>
-              </aside>
-            </div>
+          <!-- Real screenshot: the caption editor with a live preview overlay -->
+          <div class="shot-frame">
+            <img
+              src="assets/demo/03-editor.png"
+              alt="Arrowlogy editor: a video frame on the left with a burned-in caption, the transcript cues on the right, and caption style controls below."
+              loading="lazy" decoding="async" width="1600" height="1000" />
           </div>
 
-          <ul class="callouts" aria-hidden="true">
+          <div class="shot-grid">
+            <figure class="shot">
+              <img src="assets/demo/01-upload.png" alt="Upload screen: choose an MP4, tick the content-policy box, and start the export." loading="lazy" decoding="async" width="1600" height="1000" />
+              <figcaption>Upload a clip and tick the content-policy box. Nothing installs.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/demo/02-captions.png" alt="Job finished: download the captioned MP4, an SRT, a WebVTT track, and a cue-timing file." loading="lazy" decoding="async" width="1600" height="1000" />
+              <figcaption>Transcription finished &mdash; download the video, SRT, WebVTT and cue timings.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/demo/04-timeline.png" alt="Timeline with two clips and a crossfade between them, plus per-clip volume and audio fades." loading="lazy" decoding="async" width="1600" height="1000" />
+              <figcaption>Line clips up, add a crossfade, set volume and audio fades.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/demo/05-style.png" alt="Caption style presets: the preview updates as you pick a look, with a small Arrowlogy mark on the free tier." loading="lazy" decoding="async" width="1600" height="1000" />
+              <figcaption>Five caption looks. Free exports carry a small Arrowlogy mark.</figcaption>
+            </figure>
+          </div>
+
+          <ul class="callouts">
             <li class="callout c1"><b>Browser editor</b> no install</li>
-            <li class="callout c2"><b>Cloud workers</b> transcode &amp; caption</li>
-            <li class="callout c3"><b>Multi-track timeline</b> video &middot; audio &middot; captions</li>
+            <li class="callout c2"><b>Own speech-to-text</b> no cloud account</li>
+            <li class="callout c3"><b>Timeline</b> clips, crossfades, audio</li>
             <li class="callout c4"><b>24-hour deletion</b> after each job</li>
           </ul>
         </div>

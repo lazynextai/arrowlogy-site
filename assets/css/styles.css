@@ -383,6 +383,43 @@ a:hover { text-decoration: underline; }
 /* ---------- editor mock ---------- */
 .preview-wrap { position: relative; }
 
+/* ---------- real product screenshots ---------- */
+.shot-frame {
+  background: #0d110a;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  line-height: 0;
+}
+.shot-frame img { display: block; width: 100%; height: auto; }
+
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.shot {
+  margin: 0;
+  background: #0d110a;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-md, 0 10px 30px rgba(0, 0, 0, 0.25));
+}
+.shot img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--border); }
+.shot figcaption {
+  padding: 12px 15px;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+/* Legacy editor mock styles are retained below but unused; kept so older
+   cached pages and any leftover markup do not render unstyled. */
+
 .app-frame {
   background: #0d110a;
   border: 1px solid var(--border);
@@ -1059,6 +1096,7 @@ a:hover { text-decoration: underline; }
   .app-body { grid-template-columns: 140px 1fr; }
   .app-assistant { display: none; }
   .callouts { grid-template-columns: repeat(2, 1fr); }
+  .shot-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 860px) {
