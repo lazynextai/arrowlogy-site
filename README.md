@@ -7,10 +7,10 @@ Static marketing site for **Arrowlogy** — a browser-based video editor with cl
 A plain static website (no build step, no framework): HTML + `assets/` (CSS, images, JS). The page's jobs are:
 
 - Explain the browser editor and the cloud-processing model
-- Collect private-beta waitlist requests via `mailto:hello@arrowlogy.com?subject=Arrowlogy%20beta`
+- Collect beta questions via `mailto:hello@arrowlogy.com?subject=Arrowlogy%20beta`
 - Publish the legal pack (Terms, Privacy, Refunds, Acceptable Use, Security, Subprocessors)
 
-There is **no macOS download** on this site. The editor is live in private beta for invited testers at [app.arrowlogy.com](https://app.arrowlogy.com); public sign-ups are not open yet, and no page should claim otherwise.
+There is **no macOS download** on this site. The editor is live in private beta at [app.arrowlogy.com](https://app.arrowlogy.com), and sign-up is open there: the app has no invite gate, so any page claiming "sign-ups are closed" or "invitation-only" is wrong.
 
 ## Deploy
 
