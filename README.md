@@ -10,7 +10,7 @@ A plain static website (no build step, no framework): HTML + `assets/` (CSS, ima
 - Collect private-beta waitlist requests via `mailto:hello@arrowlogy.com?subject=Arrowlogy%20beta`
 - Publish the legal pack (Terms, Privacy, Refunds, Acceptable Use, Security, Subprocessors)
 
-There is **no macOS download** on this site. The editor is not publicly live yet, and no page should claim otherwise.
+There is **no macOS download** on this site. The editor is live in private beta for invited testers at [app.arrowlogy.com](https://app.arrowlogy.com); public sign-ups are not open yet, and no page should claim otherwise.
 
 ## Deploy
 
