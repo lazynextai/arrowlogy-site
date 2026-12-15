@@ -38,7 +38,9 @@ Config lives in [`wrangler.toml`](wrangler.toml) — `pages_build_output_dir = "
 
 ## Legal status
 
-Every legal page carries the line **"Last updated 26 November 2026 · Beta — pending counsel review"** and states plainly that it has not been reviewed by a lawyer. Governing law and jurisdiction are placeholders marked for counsel. See `~/.openchatcut/WEB-PIVOT/LEGAL-PACK.md` for what is published and what counsel must finalise.
+The legal pages are complete, live documents. Each one carries an effective date and a "last updated" date, describes what the product does today, and ends with one honest line: they are not legal advice, and a professional review is planned before any paid plan launches. There are no placeholders and no "pending counsel" hedges on the live pages. Governing law is deliberately not asserted, because it has not been decided; the disputes section says instead that mandatory consumer law where the reader lives applies.
+
+Before charging money, an owner decision is needed on: governing law and courts, a registered company name and address (none is published today), and the paid-plan refund and tax terms.
 
 ## Updating copy
 

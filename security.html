@@ -56,13 +56,13 @@
       <div class="legal-head">
         <p class="section-eyebrow">Legal</p>
         <h1>Security</h1>
-        <p class="legal-meta">Last updated 26 November 2026 &middot; Beta &mdash; pending counsel review</p>
+        <p class="legal-meta">Effective 15 December 2026 &middot; Last updated 15 December 2026</p>
       </div>
 
       <div class="legal-notice">
         <strong>Where we are.</strong> Arrowlogy is a small private beta, so this page describes the
         practices we have implemented honestly &mdash; no certifications claimed, no audit badges we have not
-        earned. Where something is still being built, it says so.
+        earned. Where something is not there yet, it says so.
       </div>
 
       <nav class="legal-toc" aria-label="Contents">
@@ -71,7 +71,7 @@
           <li><a href="#transfer">Data in transit</a></li>
           <li><a href="#storage">Storage and access</a></li>
           <li><a href="#retention">Short retention</a></li>
-          <li><a href="#workers">Cloud workers</a></li>
+          <li><a href="#workers">Our servers</a></li>
           <li><a href="#accounts">Accounts</a></li>
           <li><a href="#providers">Providers</a></li>
           <li><a href="#incidents">If something goes wrong</a></li>
@@ -94,7 +94,7 @@
           <li>Uploaded media sits in object storage that is not publicly listable, addressed by long, unguessable keys.</li>
           <li>Access to production systems is limited to the people who need it, using individual accounts rather than shared logins.</li>
           <li>Secrets and keys are kept out of the website code and out of the public repository.</li>
-          <li>Where our storage provider supports it, media is encrypted at rest. The final storage vendor and its encryption details are still being confirmed &mdash; see <a href="/subprocessors">Subprocessors</a>.</li>
+          <li>Where our storage provider supports it, media is encrypted at rest. Uploads are held in Cloudflare R2 &mdash; see <a href="/subprocessors">Subprocessors</a> for the full list.</li>
         </ul>
 
         <h2 id="retention">3. Short retention is a security control</h2>
@@ -105,7 +105,7 @@
           target. The full schedule is in our <a href="/privacy">Privacy Policy</a>.
         </p>
 
-        <h2 id="workers">4. Cloud workers</h2>
+        <h2 id="workers">4. Our servers</h2>
         <p>
           Transcoding, captioning and rendering run on automated workers, each handling a single job rather
           than holding a shared pool of everyone&rsquo;s footage. Workers reach only the files for the job
@@ -116,18 +116,20 @@
         <h2 id="accounts">5. Accounts</h2>
         <ul>
           <li>Passwords are stored hashed, never in plain text.</li>
-          <li>You can sign in with Google instead of setting a password; we never see your Google credentials.</li>
+          <li>You must confirm your email address before you can sign in and use the editor. That keeps someone from creating an account against another person&rsquo;s address.</li>
+          <li>When Google sign-in is switched on, you can use it instead of a password; we never see your Google credentials.</li>
           <li>Use a unique password and a password manager. Tell us immediately if you suspect someone else has access.</li>
-          <li>Two-factor authentication is not available in the beta yet. It is on the list before wider release.</li>
+          <li>Two-factor authentication is not available yet. It is on the list before wider release.</li>
         </ul>
 
         <h2 id="providers">6. Providers</h2>
         <p>
-          We use a deliberately short list of infrastructure providers: <strong>Google Workspace</strong> for
-          email and <strong>Cloudflare</strong> for hosting and delivery, both confirmed. Object storage and
-          speech-to-text vendors are still being finalised and will be published on the
-          <a href="/subprocessors">Subprocessors</a> page before the beta widens. Each provider processes data
-          only on our instructions.
+          We use a deliberately short list of infrastructure providers: <strong>Cloudflare</strong> for
+          hosting, file storage and outgoing email, <strong>Neon</strong> for the database, and
+          <strong>Google</strong> for the support mailbox. Transcription runs on our own servers, so your
+          audio is never sent to an outside captioning service. The full list, with what each one touches,
+          is on the <a href="/subprocessors">Subprocessors</a> page. Each provider processes data only on our
+          instructions.
         </p>
 
         <h2 id="incidents">7. If something goes wrong</h2>
@@ -165,8 +167,9 @@
 
         <hr />
         <p>
-          <strong>Status:</strong> beta-era document, published 26 November 2026, pending review by
-          qualified counsel. This page is not legal advice to you.
+          <strong>About this page.</strong> Effective and last updated 15 December 2026. It is written
+          plainly by the person who runs Arrowlogy, not by a law firm, so it is <strong>not legal
+          advice</strong>. A professional legal review is planned before any paid plan launches.
         </p>
       </div>
 
@@ -199,6 +202,10 @@
       </nav>
 
       <p class="footer-links">
+        <a href="https://app.arrowlogy.com/sign-up">Create an account</a>
+        &middot;
+        <a href="https://app.arrowlogy.com/sign-in">Sign in</a>
+        &middot;
         <!--email_off--><a href="mailto:hello@arrowlogy.com">hello@arrowlogy.com</a><!--/email_off-->
         &middot;
         <a href="https://github.com/lazynextai/arrowlogy/discussions" target="_blank" rel="noopener noreferrer">Feedback</a>

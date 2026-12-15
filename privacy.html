@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Arrowlogy</title>
 
-  <meta name="description" content="What Arrowlogy collects, why, how long we keep it (media deleted within 24 hours), your rights, and the fact that we never sell your data." />
+  <meta name="description" content="What Arrowlogy collects, why, how long we keep it (media deleted automatically within 24 hours), your rights, and the fact that we never sell your data." />
   <meta name="theme-color" content="#0b0e08" />
   <link rel="canonical" href="https://arrowlogy.com/privacy" />
 
@@ -56,15 +56,15 @@
       <div class="legal-head">
         <p class="section-eyebrow">Legal</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Last updated 26 November 2026 &middot; Beta &mdash; pending counsel review</p>
+        <p class="legal-meta">Effective 15 December 2026 &middot; Last updated 15 December 2026</p>
       </div>
 
       <div class="legal-notice">
         <strong>The short version.</strong> We collect what we need to run a video editor: your account
-        details, the media you upload, and basic technical logs. Your media is processed in the cloud and
-        <strong>deleted within 24 hours of a job finishing</strong>. We <strong>never sell your data</strong>
-        and we do not use your content to train models. This policy is written plainly and has
-        <strong>not yet been reviewed by a lawyer</strong>.
+        details, the media you upload, and basic technical logs. Your media is processed on our servers and
+        <strong>deleted automatically within 24 hours of a job finishing</strong>. We <strong>never sell
+        your data</strong> and we do not use your content to train models. You can delete your account and
+        everything in it from inside the app.
       </div>
 
       <nav class="legal-toc" aria-label="Contents">
@@ -96,7 +96,7 @@
         </p>
         <p>
           The Service is in private beta. The editor is live at
-          <a href="https://app.arrowlogy.com">app.arrowlogy.com</a>, where you can create an account.
+          <a href="https://app.arrowlogy.com">app.arrowlogy.com</a>, where anyone can create an account.
           This policy describes how the beta works and the retention rules we are committing to for it.
         </p>
 
@@ -104,9 +104,11 @@
         <h3>Information you give us</h3>
         <ul>
           <li><strong>Account details</strong> &mdash; your email address, a password (stored hashed), and a display name if you set one.</li>
-          <li><strong>Google sign-in details</strong> &mdash; if Google sign-in is enabled and you choose it, we receive your email address, name and profile identifier from Google. We do not receive your Google password.</li>
-          <li><strong>Your content</strong> &mdash; the video, audio, images, captions and project data you upload or create, plus the exports we render for you.</li>
-          <li><strong>Messages you send us</strong> &mdash; beta requests, support emails and feedback, including anything you attach.</li>
+          <li><strong>Google sign-in details</strong> &mdash; if Google sign-in is switched on and you choose it, we receive your email address, name and profile identifier from Google. We never receive your Google password.</li>
+          <li><strong>Your media</strong> &mdash; the video and audio files you upload. These are deleted automatically within 24 hours of the job finishing.</li>
+          <li><strong>Your text</strong> &mdash; the transcripts and subtitle text we generate from your audio, and the edits you make to them, plus project and timeline settings. Text is small, so it stays while your project exists.</li>
+          <li><strong>Your exports</strong> &mdash; the MP4, SRT and VTT files we render for you, held only long enough for you to download them.</li>
+          <li><strong>Messages you send us</strong> &mdash; support emails and feedback, including anything you attach.</li>
         </ul>
 
         <h3>Information we collect automatically</h3>
@@ -127,14 +129,14 @@
         <ul>
           <li><strong>To provide the Service</strong> &mdash; authenticate you, store and process your uploads, run jobs, and return your exports.</li>
           <li><strong>To keep it working and safe</strong> &mdash; debugging, abuse prevention, fraud and malware checks, rate limiting, and enforcing our terms.</li>
-          <li><strong>To communicate</strong> &mdash; answering your beta questions, security notices, and replies to your emails. Marketing email is opt-in only.</li>
+          <li><strong>To communicate</strong> &mdash; answering your questions, security and account notices, and replies to your emails. We do not send marketing email today; if we ever do, it will be opt-in only.</li>
           <li><strong>To improve the product</strong> &mdash; understanding aggregate usage and failure patterns. We use aggregated and de-identified signals, not your footage, to do this.</li>
           <li><strong>To comply with the law</strong> &mdash; responding to valid legal requests and meeting our record-keeping duties.</li>
         </ul>
         <p>
           Where data protection law requires a legal basis, we rely on performance of our contract with you
           (running the Service), our legitimate interests (security, debugging, improving the product),
-          consent (optional marketing email), and legal obligation where applicable.
+          consent (for any optional communication you ask for), and legal obligation where applicable.
         </p>
         <p>
           <strong>We do not use your content to train machine-learning models</strong>, and we do not sell
@@ -148,9 +150,14 @@
         </p>
         <p>
           This marketing site uses <strong>Cloudflare Web Analytics</strong>, a privacy-focused,
-          cookie-free traffic measurement tool. It reports aggregate page views and performance, not
-          individual profiles. It excludes visitors in the EU by default unless consent is in place, which
-          means EU traffic may be undercounted. We do not run advertising trackers or sell analytics data.
+          cookie-free traffic measurement tool. It reports aggregate page views and page performance, not
+          individual profiles, and it does not follow you to other sites. We do not run advertising
+          trackers, and we do not sell analytics data. Because it sets no cookies, there is no analytics
+          cookie banner on this site.
+        </p>
+        <p>
+          The editor at <a href="https://app.arrowlogy.com">app.arrowlogy.com</a> keeps you signed in with
+          a session cookie. Signing out, or deleting your account, ends it.
         </p>
 
         <h2 id="retention">5. How long we keep it</h2>
@@ -160,35 +167,44 @@
           </thead>
           <tbody>
             <tr>
-              <td>Uploaded source media and intermediate files</td>
-              <td><strong>Deleted within 24 hours</strong> of the job finishing, or sooner</td>
+              <td>Uploaded video and audio, intermediate files, and rendered exports (MP4, SRT, VTT)</td>
+              <td><strong>Deleted automatically within 24 hours</strong> of the job finishing, or sooner</td>
             </tr>
             <tr>
-              <td>Rendered exports</td>
-              <td>Held only long enough for you to download them, then deleted &mdash; within 24 hours by default</td>
+              <td>Transcripts, subtitle text and your edits to them</td>
+              <td>While the project exists &mdash; text survives the deletion of the video it came from</td>
             </tr>
             <tr>
-              <td>Project metadata (timeline, settings)</td>
-              <td>While your account exists</td>
+              <td>Project and timeline settings</td>
+              <td>While your project exists</td>
             </tr>
             <tr>
               <td>Account details</td>
-              <td>While your account exists, then deleted within 30 days of a verified deletion request</td>
+              <td>While your account exists. Deleting your account in the app removes them immediately</td>
             </tr>
             <tr>
-              <td>Job and security logs</td>
-              <td>Up to 90 days, unless needed longer for an active security or abuse investigation</td>
+              <td>Job records (type, status, size, timings) and short technical logs</td>
+              <td>While the project exists, so the editor can still show what happened after the files are gone</td>
             </tr>
             <tr>
               <td>Emails you send us</td>
-              <td>Up to 24 months, so we can follow up on beta and support threads</td>
+              <td>Up to 24 months, so we can follow up on support threads</td>
             </tr>
           </tbody>
         </table>
         <p>
-          The 24-hour media rule is a commitment, not an aspiration. If a shorter period is technically
-          possible for a given job, we delete sooner. Do not treat our storage as a backup: keep your own
+          The 24-hour media rule is enforced by a scheduled cleanup that runs hourly, so a file can live
+          slightly past the 24-hour mark before the next run removes it. Where a shorter period is
+          technically possible, we delete sooner. Do not treat our storage as a backup: keep your own
           master copies.
+        </p>
+        <p>
+          <strong>Deleting your account.</strong> You can do it yourself: sign in, open <em>Account</em>,
+          and use &ldquo;Delete this account&rdquo;. It deletes your projects, uploads, transcripts,
+          subtitle text, job records, renders and signed-in sessions straight away, and cannot be undone.
+          You can also email
+          <!--email_off--><a href="mailto:hello@arrowlogy.com?subject=Arrowlogy%20account%20deletion">hello@arrowlogy.com</a><!--/email_off-->
+          and we will do it for you.
         </p>
 
         <h2 id="sharing">6. Who we share it with</h2>
@@ -197,9 +213,11 @@
           share it only with service providers who process it on our behalf, and only as far as needed:
         </p>
         <ul>
-          <li><strong>Hosting and delivery</strong> &mdash; Cloudflare serves this site and helps protect it.</li>
-          <li><strong>Email</strong> &mdash; Google Workspace handles our mailbox, including beta requests.</li>
-          <li><strong>Storage and speech-to-text</strong> &mdash; vendors for object storage and captioning are still being finalised; they will be listed on the <a href="/subprocessors">Subprocessors</a> page before the beta opens more widely.</li>
+          <li><strong>Hosting and delivery</strong> &mdash; serves this website, runs the editor, and protects it at the edge.</li>
+          <li><strong>Database</strong> &mdash; holds your account details, project settings, transcripts, subtitle text and job records.</li>
+          <li><strong>File storage</strong> &mdash; holds your uploads and rendered exports until the 24-hour cleanup removes them.</li>
+          <li><strong>Email delivery</strong> &mdash; sends account confirmation, password resets and notices from <code>no-reply@arrowlogy.com</code>.</li>
+          <li><strong>Speech-to-text</strong> &mdash; none. Transcription runs on our own servers, so your audio is not sent to an outside captioning provider.</li>
         </ul>
         <p>We may also disclose data where we are legally required to, or to:</p>
         <ul>
@@ -208,15 +226,16 @@
           <li>protect the rights, safety and property of our users, the public, or us; or</li>
           <li>complete a merger, acquisition or sale of assets, in which case we will tell you before your data becomes subject to a different policy.</li>
         </ul>
-        <p>The current provider list, with roles, is kept on the <a href="/subprocessors">Subprocessors</a> page.</p>
+        <p>The <a href="/subprocessors">Subprocessors</a> page names the provider behind each purpose.</p>
 
         <h2 id="transfers">7. Where your data goes</h2>
         <p>
           We and our providers may process data in countries other than yours, including the United States
-          and the European Union. Where data protection law requires it, we rely on appropriate safeguards
-          such as standard contractual clauses. Our counsel will confirm the final transfer mechanism; the
-          hosting and storage regions will be listed on the
-          <a href="/subprocessors">Subprocessors</a> page once vendors are final.
+          and the European Union. We choose a region close to where our users are, but some providers run
+          globally. Where data protection law requires safeguards for a transfer, we use the ones that
+          provider offers, such as standard contractual clauses, and we are responsible for putting them in
+          place. Which provider handles which purpose is listed on the
+          <a href="/subprocessors">Subprocessors</a> page.
         </p>
 
         <h2 id="security">8. How we protect it</h2>
@@ -225,7 +244,7 @@
           <li>Access to production systems limited to the people who need it, with individual accounts.</li>
           <li>Uploads held in object storage that is not publicly listable, addressed by unguessable keys.</li>
           <li>Short retention windows, so there is less data to lose.</li>
-          <li>Abuse and malware checks before media is processed.</li>
+          <li>Uploads are checked against their declared file type, and the file name and project name are screened against our content rules, before processing starts.</li>
         </ul>
         <p>
           No system is perfectly secure. If a breach affects your personal data, we will notify you and the
@@ -241,14 +260,16 @@
           <li><strong>Delete</strong> your account and data (subject to legal retention duties);</li>
           <li><strong>Restrict or object</strong> to certain processing;</li>
           <li><strong>Port</strong> data you gave us in a machine-readable format;</li>
-          <li><strong>Withdraw consent</strong> for optional processing such as marketing email; and</li>
+          <li><strong>Withdraw consent</strong> for any optional processing you have agreed to; and</li>
           <li><strong>Complain</strong> to your local data protection authority.</li>
         </ul>
         <p>
           To exercise any of these, email
           <!--email_off--><a href="mailto:hello@arrowlogy.com?subject=Arrowlogy%20privacy%20request">hello@arrowlogy.com</a><!--/email_off-->
           with the subject &ldquo;Privacy request&rdquo;. We aim to respond within 30 days. We may need to
-          verify your identity first, and we will not charge you for a normal request.
+          verify your identity first, and we will not charge you for a normal request. Deletion is also
+          self-service: <em>Account</em> &rarr; &ldquo;Delete this account&rdquo; in the editor removes your
+          account and its data straight away.
         </p>
 
         <h2 id="children">10. Children</h2>
@@ -260,8 +281,9 @@
         <h2 id="changes">11. Changes</h2>
         <p>
           We will update this policy as the beta develops and change the date at the top. For material
-          changes we will email beta users. Continuing to use the Service after a change means you accept
-          the updated policy.
+          changes we will tell you by email at the address on your account, or with a clear notice in the
+          editor. Continuing to use the Service after a change means you accept the updated policy. If you
+          do not accept it, stop using the Service and delete your account.
         </p>
 
         <h2 id="contact">12. Contact</h2>
@@ -272,8 +294,9 @@
 
         <hr />
         <p>
-          <strong>Status:</strong> beta-era document, published 26 November 2026, pending review by
-          qualified counsel. This page is not legal advice to you.
+          <strong>About this page.</strong> Effective and last updated 15 December 2026. It is written
+          plainly by the person who runs Arrowlogy, not by a law firm, so it is <strong>not legal
+          advice</strong>. A professional legal review is planned before any paid plan launches.
         </p>
       </div>
 
@@ -306,6 +329,10 @@
       </nav>
 
       <p class="footer-links">
+        <a href="https://app.arrowlogy.com/sign-up">Create an account</a>
+        &middot;
+        <a href="https://app.arrowlogy.com/sign-in">Sign in</a>
+        &middot;
         <!--email_off--><a href="mailto:hello@arrowlogy.com">hello@arrowlogy.com</a><!--/email_off-->
         &middot;
         <a href="https://github.com/lazynextai/arrowlogy/discussions" target="_blank" rel="noopener noreferrer">Feedback</a>
