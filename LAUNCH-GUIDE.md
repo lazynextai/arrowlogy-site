@@ -1,5 +1,7 @@
 # Arrowlogy Launch Guide
 
+> **Historical. This is not current.** This guide records the November 2026 desktop-app launch. It is not the live product, marketing site, or deploy instructions.
+
 > **Status (2026-11-21 — 100% free path):** Site is live at **https://arrowlogy.com** (and www) on the
 > admin@arrowlogy.com Cloudflare Pages project (`arrowlogy-cts.pages.dev`). Domain
 > connect is done — see `~/Desktop/CONNECT-ARROWLOGY-COM.md`. DMG download points at
